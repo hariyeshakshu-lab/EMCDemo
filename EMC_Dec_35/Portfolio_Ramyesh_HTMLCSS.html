@@ -1,0 +1,576 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ramyesh - Portfolio</title>
+
+    <style>
+
+        /* UNIVERSAL SELECTOR */
+        * {
+            box-sizing: border-box;
+        }
+
+        /* BODY */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f2f5;
+            color: #333333;
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+
+        /* MAIN CONTAINER */
+        .portfolio {
+            max-width: 60rem;
+            margin: 0 auto;
+        }
+
+        /* NAVIGATION */
+        .portfolio__navigation {
+            background-color: #17365d;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            margin-bottom: 1.5rem;
+        }
+
+        .portfolio__navigation a {
+            color: #ffffff;
+            text-decoration: none;
+            margin-right: 1.5rem;
+            font-size: 1rem;
+        }
+
+        .portfolio__navigation a:hover {
+            text-decoration: underline;
+        }
+
+        /* COMMON SECTION STYLING */
+        .portfolio__section {
+            background-color: #ffffff;
+            color: #333333;
+            padding: 2rem;
+            margin-bottom: 1.5rem;
+            border-radius: 0.5rem;
+            box-shadow: 0 0.125rem 0.5rem rgba(0, 0, 0, 0.08);
+        }
+
+        /* MAIN HEADING */
+        .portfolio__title {
+            color: #17365d;
+            font-size: 2rem;
+            margin-bottom: 0.5em;
+        }
+
+        /* SECTION HEADING */
+        .portfolio__heading {
+            color: #17365d;
+            font-size: 1.5rem;
+            border-bottom: 0.125rem solid #dce3ec;
+            padding-bottom: 0.5em;
+            margin-bottom: 1em;
+        }
+
+        /* SUBHEADING */
+        .portfolio__subheading {
+            color: #3976a8;
+            font-size: 1.15rem;
+            margin-bottom: 0.5em;
+        }
+
+        /* PARAGRAPH */
+        .portfolio__text {
+            color: #444444;
+            font-size: 1rem;
+            margin-bottom: 1em;
+        }
+
+        /* LINKS */
+        .portfolio__link {
+            color: #2673b8;
+            text-decoration: none;
+        }
+
+        .portfolio__link:hover {
+            color: #17365d;
+            text-decoration: underline;
+        }
+
+        /* HIDE ALL OTHER SECTIONS */
+        .portfolio__hidden {
+            display: none;
+        }
+
+        /* SHOW THE SELECTED SECTION */
+        .portfolio__hidden:target {
+            display: block;
+        }
+
+        /* HOME SECTION IS VISIBLE BY DEFAULT */
+        .portfolio__home {
+            display: block;
+        }
+
+        /* HIDE HOME WHEN ANOTHER SECTION IS SELECTED */
+        .portfolio__hidden:target ~ .portfolio__home {
+            display: none;
+        }
+
+        /* CONTACT SECTION */
+        .portfolio__section--contact {
+            background-color: #17365d;
+            color: #ffffff;
+            text-align: center;
+        }
+
+        .portfolio__section--contact .portfolio__heading,
+        .portfolio__section--contact .portfolio__text,
+        .portfolio__section--contact .portfolio__link {
+            color: #ffffff;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <main class="portfolio">
+
+        <!-- NAVIGATION MENU -->
+        <nav class="portfolio__navigation">
+
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#projects">Projects</a>
+            <a href="#education">Education</a>
+            <a href="#contact">Contact</a>
+
+        </nav>
+
+
+        <!-- ABOUT SECTION -->
+        <section id="about"
+                 class="portfolio__section portfolio__hidden">
+
+            <h2 class="portfolio__heading">About Me</h2>
+
+            <p class="portfolio__text">
+                I am a Technical Program Manager and AI product
+                builder with experience in AI, cloud and
+                automotive software.
+            </p>
+
+            <p class="portfolio__text">
+                I have worked with Bosch and HELLA, managing
+                technical projects, Agile transformations and
+                software delivery across international teams.
+            </p>
+
+            <p class="portfolio__text">
+                My background combines software engineering,
+                Agile project management and AI product development.
+            </p>
+
+            <p class="portfolio__text">
+                I am particularly interested in building
+                AI-powered products and improving engineering
+                productivity through automation.
+            </p>
+
+        </section>
+
+
+        <!-- SKILLS SECTION -->
+        <section id="skills"
+                 class="portfolio__section portfolio__hidden">
+
+            <h2 class="portfolio__heading">Technical Skills</h2>
+
+            <h3 class="portfolio__subheading">
+                AI Product Management
+            </h3>
+
+            <p class="portfolio__text">
+                AI Product Roadmap, LLM Guardrails,
+                LLM Evaluations, LLM Agent Design,
+                LLM APIs, AI Adoption
+            </p>
+
+            <h3 class="portfolio__subheading">
+                Program Management
+            </h3>
+
+            <p class="portfolio__text">
+                Planning and Estimation, Risk Management,
+                Capacity Planning, OKRs, Success Metrics,
+                Executive Reporting
+            </p>
+
+            <h3 class="portfolio__subheading">
+                Agile Methodologies
+            </h3>
+
+            <p class="portfolio__text">
+                Scrum, Kanban, SAFe 6.0,
+                Agile Transformation, Release Planning
+            </p>
+
+            <h3 class="portfolio__subheading">
+                Engineering and Tools
+            </h3>
+
+            <p class="portfolio__text">
+                MATLAB, Simulink, IBM DOORS Next,
+                Jira, Confluence, Git, CI/CD
+            </p>
+
+            <h3 class="portfolio__subheading">
+                Languages
+            </h3>
+
+            <p class="portfolio__text">
+                English, German, Tamil and Telugu
+            </p>
+
+        </section>
+
+
+        <!-- EXPERIENCE SECTION -->
+        <section id="experience"
+                 class="portfolio__section portfolio__hidden">
+
+            <h2 class="portfolio__heading">
+                Professional Experience
+            </h2>
+
+            <h3 class="portfolio__subheading">
+                Technical Project & Agile Delivery Manager -
+                Bosch Digital
+            </h3>
+
+            <p class="portfolio__text">
+                <strong>December 2023 - Present</strong>
+            </p>
+
+            <p class="portfolio__text">
+                Official designation: Agile Team Coach.
+            </p>
+
+            <p class="portfolio__text">
+                Reduced sprint-planning effort by approximately
+                50% for 30+ engineers by designing and deploying
+                3 LLM-powered Jira agents.
+            </p>
+
+            <p class="portfolio__text">
+                Improved delivery predictability from approximately
+                50% to over 75% by leading an Agile transformation
+                for 4 teams across 5 global sites.
+            </p>
+
+            <p class="portfolio__text">
+                Reduced blocker resolution time from 5 days
+                to under 48 hours.
+            </p>
+
+            <p class="portfolio__text">
+                Maintained more than 90% on-time delivery
+                across 20+ concurrent releases.
+            </p>
+
+
+            <h3 class="portfolio__subheading">
+                Technical Project Manager / Agile Master -
+                Robert Bosch GmbH
+            </h3>
+
+            <p class="portfolio__text">
+                <strong>January 2022 - November 2023</strong>
+            </p>
+
+            <p class="portfolio__text">
+                Led release planning, delivery governance
+                and risk management for ADAS Level 2
+                and Level 3 software.
+            </p>
+
+            <p class="portfolio__text">
+                Worked with engineering, architecture
+                and validation teams.
+            </p>
+
+            <p class="portfolio__text">
+                Introduced delivery KPIs such as cycle time
+                and burndown reporting.
+            </p>
+
+
+            <h3 class="portfolio__subheading">
+                Model-Based Software Engineer /
+                Requirements Manager / Scrum Master - HELLA
+            </h3>
+
+            <p class="portfolio__text">
+                <strong>May 2019 - December 2021</strong>
+            </p>
+
+            <p class="portfolio__text">
+                Led Scrum activities for teams across
+                3 international sites.
+            </p>
+
+            <p class="portfolio__text">
+                Managed backlog prioritisation and requirements
+                for 3 global OEM accounts using IBM DOORS Next.
+            </p>
+
+            <p class="portfolio__text">
+                Developed safety-compliant embedded software
+                using MATLAB and Simulink.
+            </p>
+
+
+            <h3 class="portfolio__subheading">
+                Earlier Experience
+            </h3>
+
+            <p class="portfolio__text">
+                Embedded Software Developer -
+                Ford-Werke GmbH (2017 - 2019)
+            </p>
+
+            <p class="portfolio__text">
+                Software Engineer -
+                Continental Automotive (2016 - 2017)
+            </p>
+
+        </section>
+
+
+        <!-- PROJECTS SECTION -->
+        <section id="projects"
+                 class="portfolio__section portfolio__hidden">
+
+            <h2 class="portfolio__heading">
+                Product Management Experience
+            </h2>
+
+            <h3 class="portfolio__subheading">
+                Agile AI Analysis Dashboard - Bosch Digital
+            </h3>
+
+            <p class="portfolio__text">
+                <strong>May 2026 - Present</strong>
+            </p>
+
+            <p class="portfolio__text">
+                Owned the product roadmap and built a dashboard
+                providing Agile teams with AI-generated analysis
+                of their delivery data.
+            </p>
+
+            <p class="portfolio__text">
+                Managed the complete AI product lifecycle,
+                from requirements and development to guardrails,
+                evaluations and release.
+            </p>
+
+
+            <h3 class="portfolio__subheading">
+                AI Interview Coach - Personal Project
+            </h3>
+
+            <p class="portfolio__text">
+                <strong>2026</strong>
+            </p>
+
+            <p class="portfolio__text">
+                Built and developed an AI interview coach for
+                Technical Program Manager and Project Manager
+                interview preparation.
+            </p>
+
+            <p class="portfolio__text">
+                Managed its roadmap, guardrails and evaluations.
+            </p>
+
+        </section>
+
+
+        <!-- EDUCATION SECTION -->
+        <section id="education"
+                 class="portfolio__section portfolio__hidden">
+
+            <h2 class="portfolio__heading">Education</h2>
+
+            <h3 class="portfolio__subheading">
+                Master of Science
+            </h3>
+
+            <p class="portfolio__text">
+                Scientific Instrumentation, Mechatronics
+                & Software Engineering
+            </p>
+
+            <p class="portfolio__text">
+                Ernst-Abbe-Hochschule Jena, Germany
+            </p>
+
+            <h3 class="portfolio__subheading">
+                Bachelor of Engineering
+            </h3>
+
+            <p class="portfolio__text">
+                Mechanical Engineering
+            </p>
+
+            <p class="portfolio__text">
+                Anna University, Chennai, India
+            </p>
+
+
+            <h2 class="portfolio__heading">
+                Certifications
+            </h2>
+
+            <p class="portfolio__text">Leading SAFe 6.0</p>
+
+            <p class="portfolio__text">ICP-ACC - ICAgile</p>
+
+            <p class="portfolio__text">
+                Advanced Certified ScrumMaster (A-CSM)
+            </p>
+
+            <p class="portfolio__text">
+                Certified ScrumMaster (CSM)
+            </p>
+
+            <p class="portfolio__text">
+                Agile Master / Coach Level 1 - Bosch
+            </p>
+
+            <p class="portfolio__text">
+                Google AI Essentials
+            </p>
+
+            <p class="portfolio__text">
+                Google Use AI Responsibly
+            </p>
+
+            <p class="portfolio__text">
+                Foundations of Project Management
+            </p>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+        <section id="contact"
+                 class="portfolio__section portfolio__section--contact portfolio__hidden">
+
+            <h2 class="portfolio__heading">
+                Contact Me
+            </h2>
+
+            <p class="portfolio__text">
+                Interested in connecting or discussing opportunities?
+            </p>
+
+            <p class="portfolio__text">
+                Email:
+                <a class="portfolio__link"
+                   href="mailto:ramyeshkr@gmail.com">
+                    Send me an email
+                </a>
+            </p>
+
+            <p class="portfolio__text">
+                LinkedIn:
+                <a class="portfolio__link"
+                   href="https://linkedin.com/in/ramyesh-k-31a597127"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Connect with me
+                </a>
+            </p>
+
+        </section>
+
+
+        <!-- HOME SECTION -->
+        <!-- Keep this section AFTER all hidden sections -->
+
+        <section id="home"
+                 class="portfolio__section portfolio__home">
+
+            <h1 class="portfolio__title">
+                Ramyesh Kumbakonam Ravichandran
+            </h1>
+
+            <h2 class="portfolio__subheading">
+                Technical Program Manager | AI Product Manager
+            </h2>
+
+            <p class="portfolio__text">
+                Ludwigsburg, Germany | Open to relocation
+            </p>
+
+            <p class="portfolio__text">
+                Phone: +91 72008 26524
+            </p>
+
+            <p class="portfolio__text">
+                Email:
+                <a class="portfolio__link"
+                   href="mailto:ramyeshkr@gmail.com">
+                    ramyeshkr@gmail.com
+                </a>
+            </p>
+
+            <p class="portfolio__text">
+                LinkedIn:
+                <a class="portfolio__link"
+                   href="https://linkedin.com/in/ramyesh-k-31a597127"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View LinkedIn Profile
+                </a>
+            </p>
+
+            <h2 class="portfolio__heading">
+                Welcome to My Portfolio
+            </h2>
+
+            <p class="portfolio__text">
+                Technical Program Manager and AI product builder
+                with 5+ years of experience leading AI, cloud and
+                automotive software programs at Bosch and HELLA.
+            </p>
+
+            <p class="portfolio__text">
+                Experienced in managing AI product roadmaps,
+                developing LLM-powered agents and leading
+                Agile transformations.
+            </p>
+
+            <p class="portfolio__text">
+                Explore the navigation menu above to learn more
+                about my skills, professional experience,
+                projects and education.
+            </p>
+
+        </section>
+
+    </main>
+
+</body>
+
+</html>

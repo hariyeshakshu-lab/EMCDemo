@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+
+
+<!-- ========================================
+     PAGE SETTINGS
+     ======================================== -->
+
+
+<!--
+  Information for the browser. Visitors do not see this part
+
+  DOCTYPE       : says this is a modern HTML page
+  html          : holds the whole page
+  head          : holds the settings of the page
+  meta charset  : shows symbols such as ₹ and ★ correctly
+  meta viewport : makes the page fit the phone screen
+  title         : is the name on the browser tab
+  link          : connects the CSS file
+-->
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LearnHub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+
+<body>
+
+
+  <!-- ========================================
+       HEADER
+       ======================================== -->
+
+
+  <!--
+    The bar at the top of the page
+
+    header      : holds everything in the top bar
+    h1          : is the main heading, used here as the logo
+    input       : is the search box
+    placeholder : is the hint text inside the search box
+    nav         : groups the main menu links
+    a           : is a link
+    href="#"    : is an empty address, to be filled in later
+  -->
+
+  <header class="top-bar">
+    <h1>LearnHub</h1>
+
+    <input placeholder="Search courses">
+
+    <nav class="menu-links">
+      <a href="#">Home</a>
+      <a href="#">Courses</a>
+      <a href="#">Contact</a>
+    </nav>
+
+    <a href="#">Login</a>
+  </header>
+
+
+  <main>
+
+
+    <!-- ========================================
+         BANNER
+         ======================================== -->
+
+
+    <!--
+      The first message visitors see
+
+      main    : holds the main content of the page
+      section : is one part of the page
+      h2      : is the heading of that part
+      p       : is a paragraph of text
+    -->
+
+    <section class="big-banner">
+      <h2>Learn new skills online</h2>
+      <p>Simple courses for beginners. Learn at your own pace, on your phone, tablet or laptop.</p>
+    </section>
+
+
+    <!-- ========================================
+         CATEGORIES
+         ======================================== -->
+
+
+    <!--
+      Quick links to each topic
+
+      section : keeps the heading and the links together
+      h2      : is the heading of this part
+      div     : groups the links, so CSS can put them in a row
+      a       : is one category link
+    -->
+
+    <section class="page-part">
+      <h2>Popular categories</h2>
+
+      <div class="category-list">
+        <a href="#">Frontend</a>
+        <a href="#">Backend</a>
+        <a href="#">Database</a>
+        <a href="#">Git</a>
+      </div>
+    </section>
+
+
+    <!-- ========================================
+         COURSES
+         ======================================== -->
+
+
+    <!--
+      Six course cards. Every card is built in the same way
+
+      div course-list : groups all the cards, so CSS can put them in columns
+      div course-box  : is one course card
+      span discount   : is the discount label, used on the HTML course only
+      img             : is the course picture
+      src             : tells the browser where the picture is
+      alt             : describes the picture if it cannot be seen
+      h3              : is the course name
+      p               : is the rating or the price
+    -->
+
+    <section class="page-part">
+      <h2>Popular courses</h2>
+
+      <div class="course-list">
+
+        <div class="course-box">
+          <span class="discount">50% OFF</span>
+          <img src="images/html.jpg" alt="HTML course">
+          <h3>HTML</h3>
+          <p>Rating: 4.5 ★</p>
+          <p class="course-price">Price: ₹499 (was ₹998)</p>
+        </div>
+
+        <div class="course-box">
+          <img src="images/css.jpg" alt="CSS course">
+          <h3>CSS</h3>
+          <p>Rating: 4.6 ★</p>
+          <p class="course-price">Price: ₹599</p>
+        </div>
+
+        <div class="course-box">
+          <img src="images/javascript.jpg" alt="JavaScript course">
+          <h3>JavaScript</h3>
+          <p>Rating: 4.8 ★</p>
+          <p class="course-price">Price: ₹899</p>
+        </div>
+
+        <div class="course-box">
+          <img src="images/react.jpg" alt="React course">
+          <h3>React</h3>
+          <p>Rating: 4.7 ★</p>
+          <p class="course-price">Price: ₹999</p>
+        </div>
+
+        <div class="course-box">
+          <img src="images/python.jpg" alt="Python course">
+          <h3>Python</h3>
+          <p>Rating: 4.6 ★</p>
+          <p class="course-price">Price: ₹799</p>
+        </div>
+
+        <div class="course-box">
+          <img src="images/github.jpg" alt="GitHub course">
+          <h3>GitHub</h3>
+          <p>Rating: 4.4 ★</p>
+          <p class="course-price">Price: ₹399</p>
+        </div>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ========================================
+       FOOTER
+       ======================================== -->
+
+
+  <!--
+    The end of the page
+
+    footer : holds the last part of the page
+    div    : groups the links, so CSS can put them in a row
+    a      : is a useful link
+    p      : is the copyright line
+  -->
+
+  <footer class="bottom-bar">
+    <div class="bottom-links">
+      <a href="#">About us</a>
+      <a href="#">Contact</a>
+      <a href="#">Help</a>
+      <a href="#">Privacy policy</a>
+    </div>
+
+    <p>Copyright 2026 LearnHub</p>
+  </footer>
+
+
+</body>
+</html>

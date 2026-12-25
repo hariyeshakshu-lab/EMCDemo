@@ -1,0 +1,532 @@
+/* ========================================
+   WHOLE PAGE
+   ======================================== */
+ 
+ 
+/*
+  Base text size
+ 
+  font-size : sets the size that every rem is based on
+*/
+ 
+html {
+  font-size: 16px;
+}
+ 
+ 
+/*
+  Removes the white edge and sets the font
+ 
+  margin      : removes the white edge around the page
+  font-family : uses one simple font everywhere
+*/
+ 
+body {
+  margin: 0;
+  font-family: Arial;
+}
+ 
+ 
+/*
+  Centres the categories and courses
+ 
+  width      : uses all the space available
+  max-width  : stops it stretching on big screens
+  margin     : centres it on the page
+  padding    : adds space inside the edges
+  box-sizing : keeps the padding inside the width
+*/
+ 
+.page-part {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+ 
+ 
+/* ========================================
+   HEADER
+   ======================================== */
+ 
+ 
+/*
+  Logo, search, menu and Login in one row. Stays at the top
+ 
+  display         : puts all the items in one row
+  justify-content : spreads the items across the full width
+  align-items     : lines the items up in the middle
+  gap             : adds space between the items
+  padding         : adds space inside the bar
+  position        : keeps the bar in view on scroll
+  top             : sticks it to the top edge
+  background      : hides the page moving behind it
+  z-index         : keeps it above the course cards
+*/
+ 
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+  background: white;
+  z-index: 10;
+}
+ 
+ 
+/*
+  Logo
+ 
+  margin : removes the extra space around the logo
+  color  : matches the colour of the site
+*/
+ 
+.top-bar h1 {
+  margin: 0;
+  color: purple;
+}
+ 
+ 
+/*
+  Search box
+ 
+  flex          : starts at 350px and shrinks if needed
+  min-width     : lets it get smaller on small screens
+  padding       : makes the box easy to type in
+  box-sizing    : keeps the padding inside the width
+  border        : draws a thin line around the box
+  border-radius : rounds the ends of the box
+*/
+ 
+.top-bar input {
+  flex: 0 1 350px;
+  min-width: 0;
+  padding: 10px;
+  box-sizing: border-box;
+  border: 1px solid gray;
+  border-radius: 20px;
+}
+ 
+ 
+/*
+  Menu and Login links
+ 
+  color : makes the links match the logo
+*/
+ 
+.top-bar a {
+  color: purple;
+}
+ 
+ 
+/*
+  Menu and Login links turn teal when the mouse is on them
+ 
+  color : changes the text to teal
+*/
+ 
+.top-bar a:hover {
+  color: teal;
+}
+ 
+ 
+/*
+  Keeps the menu links side by side
+ 
+  display : puts the links side by side
+  gap     : adds space between the links
+*/
+ 
+.menu-links {
+  display: flex;
+  gap: 15px;
+}
+ 
+ 
+/* ========================================
+   BANNER
+   ======================================== */
+ 
+ 
+/*
+  Purple area with the main message
+ 
+  display         : lets us control where the text sits
+  flex-direction  : puts the heading above the text
+  justify-content : centres the text from top to bottom
+  min-height      : at least 30% of the screen height
+  background      : makes the banner stand out
+  color           : makes the text easy to read on purple
+  text-align      : centres the text from left to right
+  padding         : adds space inside the banner
+*/
+ 
+.big-banner {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 30vh;
+  background: purple;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+ 
+ 
+/*
+  Main heading
+ 
+  font-size : makes the heading large
+  margin    : removes the extra space around it
+*/
+ 
+.big-banner h2 {
+  font-size: 2rem;
+  margin: 0;
+}
+ 
+ 
+/* ========================================
+   CATEGORIES
+   ======================================== */
+ 
+ 
+/*
+  Grid of category links, two in a row on phones
+ 
+  display               : arranges the links in rows and columns
+  grid-template-columns : makes two equal columns
+  gap                   : adds space between the links
+*/
+ 
+.category-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 15px;
+}
+ 
+ 
+/*
+  One category link
+ 
+  border        : draws a box around the link
+  border-radius : rounds the corners
+  padding       : makes the box bigger and easy to tap
+  text-align    : centres the text
+  color         : matches the colour of the site
+*/
+ 
+.category-list a {
+  border: 1px solid gray;
+  border-radius: 15px;
+  padding: 1rem;
+  text-align: center;
+  color: purple;
+}
+ 
+ 
+/*
+  Category colour when the mouse is on it
+ 
+  background : fills the box with purple
+  color      : keeps the text readable on purple
+*/
+ 
+.category-list a:hover {
+  background: purple;
+  color: white;
+}
+ 
+ 
+/* ========================================
+   COURSES
+   ======================================== */
+ 
+ 
+/*
+  Grid of courses, one in a row on phones
+ 
+  display               : arranges the cards in rows and columns
+  grid-template-columns : makes one column for phones
+  gap                   : adds space between the cards
+*/
+ 
+.course-list {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 15px;
+}
+ 
+ 
+/*
+  One course card with rounded corners
+ 
+  position      : lets the discount sit in its corner
+  min-width     : lets the card shrink on small screens
+  padding       : adds space inside the card
+  border        : draws a thin line around the card
+  border-radius : rounds the corners
+  transition    : animates the zoom smoothly
+*/
+ 
+.course-box {
+  position: relative;
+  min-width: 0;
+  padding: 1rem;
+  border: 1px solid gray;
+  border-radius: 15px;
+  transition: transform 0.3s ease;
+}
+ 
+ 
+/*
+  Card zooms in and turns lavender when the mouse is on it
+ 
+  background : changes the card colour
+  transform  : makes the card bigger
+*/
+ 
+.course-box:hover {
+  background: lavender;
+  transform: scale(1.05);
+}
+ 
+ 
+/*
+  Keeps the picture inside the card
+ 
+  max-width     : stops the picture leaving the card
+  height        : keeps the shape of the picture
+  display       : removes the small gap under it
+  border-radius : rounds the corners of the picture
+*/
+ 
+.course-box img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 10px;
+}
+ 
+ 
+/*
+  Course name
+ 
+  margin : 15px above and 5px below the name
+*/
+ 
+.course-box h3 {
+  margin: 15px 0 5px 0;
+}
+ 
+ 
+/*
+  Rating and price lines
+ 
+  margin : keeps the lines close together
+*/
+ 
+.course-box p {
+  margin: 5px 0;
+}
+ 
+ 
+/*
+  Makes the price stand out
+ 
+  font-size : makes the price larger
+  color     : makes the price easy to notice
+*/
+ 
+.course-box .course-price {
+  font-size: 1.25rem;
+  color: purple;
+}
+ 
+ 
+/*
+  Discount label in the top right corner
+ 
+  position      : lets us place it anywhere in the card
+  top           : 5px from the top of the card
+  right         : 5px from the right of the card
+  background    : makes the offer easy to notice
+  color         : makes the text readable on red
+  padding       : adds space around the text
+  border-radius : rounds the corners
+*/
+ 
+.discount {
+  position: absolute;
+  top: 5px;
+  right: 5px;
+  background: red;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 10px;
+}
+ 
+ 
+/* ========================================
+   FOOTER
+   ======================================== */
+ 
+ 
+/*
+  Purple area at the end of the page
+ 
+  background : matches the banner
+  color      : makes the text readable on purple
+  text-align : centres the text
+  padding    : adds space inside the footer
+*/
+ 
+.bottom-bar {
+  background: purple;
+  color: white;
+  text-align: center;
+  padding: 1.5rem;
+}
+ 
+ 
+/*
+  Footer links
+ 
+  color : makes the links readable on purple
+*/
+ 
+.bottom-bar a {
+  color: white;
+}
+ 
+ 
+/*
+  Puts the footer links in a centred row
+ 
+  display         : puts the links in one row
+  justify-content : centres the links
+  flex-wrap       : moves links down if there is no space
+  gap             : adds space between the links
+*/
+ 
+.bottom-links {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+ 
+ 
+/* ========================================
+   PHONE (600px and smaller)
+   ======================================== */
+ 
+ 
+@media (max-width: 600px) {
+ 
+  /*
+    Lets items move to the next row
+ 
+    flex-wrap : lets items move to the next row
+  */
+ 
+  .top-bar {
+    flex-wrap: wrap;
+  }
+ 
+ 
+  /*
+    Search box gets its own row
+ 
+    order      : places it after the logo and Login
+    flex-basis : gives it a full row
+  */
+ 
+  .top-bar input {
+    order: 1;
+    flex-basis: 100%;
+  }
+ 
+ 
+  /*
+    Menu gets its own row
+ 
+    order           : places it after the search box
+    flex-basis      : gives it a full row
+    justify-content : spreads the links across the row
+  */
+ 
+  .menu-links {
+    order: 2;
+    flex-basis: 100%;
+    justify-content: space-between;
+  }
+ 
+}
+ 
+ 
+/* ========================================
+   TABLET (601px and wider)
+   ======================================== */
+ 
+ 
+@media (min-width: 601px) {
+ 
+  /*
+    Two courses in a row
+ 
+    grid-template-columns : makes two equal columns
+  */
+ 
+  .course-list {
+    grid-template-columns: repeat(2, 1fr);
+  }
+ 
+ 
+  /*
+    Four categories in a row
+ 
+    grid-template-columns : makes four equal columns
+  */
+ 
+  .category-list {
+    grid-template-columns: repeat(4, 1fr);
+  }
+ 
+}
+ 
+ 
+/* ========================================
+   DESKTOP (1025px and wider)
+   ======================================== */
+ 
+ 
+@media (min-width: 1025px) {
+ 
+  /*
+    Three courses in a row
+ 
+    grid-template-columns : makes three equal columns
+  */
+ 
+  .course-list {
+    grid-template-columns: repeat(3, 1fr);
+  }
+ 
+ 
+  /*
+    Larger main heading
+ 
+    font-size : makes it larger, as there is more space
+  */
+ 
+  .big-banner h2 {
+    font-size: 3rem;
+  }
+ 
+}
+ 

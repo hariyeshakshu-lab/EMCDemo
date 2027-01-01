@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+
+<!-- Page settings and CSS files -->
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Study Planner</title>
+  <link rel="stylesheet" href="output.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- Header with the app name -->
+  <header class="bg-blue-900 text-white px-4 py-6">
+    <div class="w-full max-w-[968px] mx-auto">
+      <h1 class="text-4xl font-bold m-0">My Study Planner</h1>
+      <p class="text-lg m-0">Add a task, tick it when it is done and track your progress.</p>
+    </div>
+  </header>
+
+  <main class="w-full max-w-[1000px] mx-auto p-4 box-border">
+
+    <!-- Total, pending and completed counts -->
+    <section class="grid grid-cols-3 gap-4 text-center">
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="total-count">0</p>
+        <p class="text-sm m-0">Total</p>
+      </div>
+
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="pending-count">0</p>
+        <p class="text-sm m-0">Pending</p>
+      </div>
+
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="completed-count">0</p>
+        <p class="text-sm m-0">Completed</p>
+      </div>
+    </section>
+
+    <!-- Progress bar and percentage -->
+    <section class="box mt-4">
+      <div class="flex justify-between items-center">
+        <h2 class="text-2xl font-bold m-0">Study progress</h2>
+        <span class="text-2xl font-bold" id="progress-text">0%</span>
+      </div>
+      <!-- script.js fills this bar -->
+      <div id="progress-bar"></div>
+    </section>
+
+    <!-- Form to add a task -->
+    <section class="box mt-4">
+      <h2 class="text-2xl font-bold m-0">Add a task</h2>
+
+      <label for="task-input">1. What do you need to do?</label>
+      <input id="task-input" placeholder="Read the class notes" maxlength="80">
+
+      <p class="question">2. Choose a priority</p>
+      <div class="flex flex-wrap gap-2">
+        <button id="high-button">High</button>
+        <button id="medium-button">Medium</button>
+        <button id="low-button">Low</button>
+      </div>
+
+      <button class="main-button mt-4" id="add-button">Add task</button>
+      <p class="message" id="add-message" role="status"></p>
+    </section>
+
+    <!-- Form to tick or delete a task by its number -->
+    <section class="box mt-4">
+      <h2 class="text-2xl font-bold m-0">Tick or delete a task</h2>
+
+      <label for="number-input">Type the task number from the list</label>
+      <div class="number-row">
+        <input id="number-input" placeholder="2" maxlength="3">
+        <button id="tick-button">Tick / untick</button>
+        <button id="delete-button">Delete</button>
+      </div>
+      <p class="message" id="change-message" role="status"></p>
+    </section>
+
+    <!-- Filter buttons and task list -->
+    <section class="box mt-4">
+      <div class="flex flex-wrap justify-between items-center gap-4">
+        <h2 class="text-2xl font-bold m-0">My tasks</h2>
+        <div class="flex flex-wrap gap-2">
+          <button id="all-button">All</button>
+          <button id="pending-button">Pending</button>
+          <button id="completed-button">Completed</button>
+        </div>
+      </div>
+
+      <!-- script.js adds the task rows here -->
+      <ul id="task-list"></ul>
+      <p class="text-sm m-0" id="list-note"></p>
+    </section>
+
+    <p class="text-sm text-center">The list resets when you reload the page.</p>
+
+  </main>
+
+  <!-- JavaScript file, loaded last so the page is ready first -->
+  <script src="script.js"></script>
+
+</body>
+</html>

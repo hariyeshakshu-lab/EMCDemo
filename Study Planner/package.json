@@ -1,0 +1,20 @@
+{
+  "name": "study-planner",
+  "version": "1.0.0",
+  "description": "My Study Planner, a to-do app",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "directories": {
+    "doc": "docs"
+  },
+  "type": "commonjs"
+}

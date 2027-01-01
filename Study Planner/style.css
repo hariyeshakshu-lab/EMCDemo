@@ -1,0 +1,190 @@
+/* The whole page: font, background and text colour */
+body {
+  margin: 0;
+  font-family: Arial;
+  background: #f2f6fb;
+  color: #172a43;
+}
+
+/* White box used for each section */
+.box {
+  background: white;
+  border: 1px solid #d9e4ef;
+  border-radius: 16px;
+  padding: 1rem;
+}
+
+/* Rounded corners for the three count boxes */
+.count-box {
+  border-radius: 16px;
+}
+
+/* Questions above the inputs and buttons */
+label,
+.question {
+  display: block;
+  margin: 16px 0 8px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+/* Boxes to type in */
+input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  min-height: 44px;
+  border: 1px solid #6b7f96;
+  border-radius: 9px;
+  font-family: Arial;
+  font-size: 16px;
+}
+
+/* Number box, Tick and Delete, one below the other on phones */
+.number-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 8px;
+}
+
+/* Small message under each form */
+.message {
+  margin: 12px 0 0;
+  min-height: 20px;
+  font-size: 14px;
+  overflow-wrap: anywhere;
+}
+
+/* Common style for every button */
+button {
+  padding: 8px 14px;
+  min-height: 44px;
+  border: 1px solid #6b7f96;
+  border-radius: 9px;
+  background: white;
+  color: #172a43;
+  font-family: Arial;
+  font-size: 14px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+/* Button turns light blue on hover */
+button:hover {
+  background: #dbeafe;
+}
+
+/* The selected button is dark blue */
+button:disabled {
+  background: #1c398e;
+  color: white;
+  cursor: default;
+}
+
+/* Wide blue Add task button */
+.main-button {
+  width: 100%;
+  background: #1447e6;
+  color: white;
+  transition: background 0.3s ease, transform 0.3s ease;
+}
+
+/* Add task button gets darker and slightly bigger on hover */
+.main-button:hover {
+  background: #1c398e;
+  transform: scale(1.02);
+}
+
+/* Delete button turns light red on hover */
+#delete-button:hover {
+  background: #ffe2e2;
+}
+
+/* Orange outline when using the Tab key */
+:focus-visible {
+  outline: 3px solid #b45f00;
+  outline-offset: 3px;
+}
+
+/* Progress bar with its parts side by side */
+#progress-bar {
+  display: flex;
+  gap: 3px;
+  margin-top: 12px;
+}
+
+/* Every part of the bar is grey at first */
+#progress-bar b,
+#progress-bar span {
+  flex: 1 1 0px;
+  height: 18px;
+  border-radius: 4px;
+  background: #d5dfeb;
+}
+
+/* Completed parts are green */
+#progress-bar b {
+  background: #008236;
+}
+
+/* Task list without bullet points */
+ul {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+}
+
+/* One task row: name on the left, priority on the right */
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 10px 12px;
+  margin-bottom: 8px;
+  border-radius: 9px;
+  background: #f2f6fb;
+  overflow-wrap: anywhere;
+  transition: background 0.3s ease;
+}
+
+/* Row gets darker on hover */
+li:hover {
+  background: #d5e3f5;
+}
+
+/* Common style for the priority labels */
+li b,
+li span,
+/* Low priority is blue */
+li small {
+  padding: 4px 10px;
+  border-radius: 7px;
+  font-size: 13px;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+/* High priority is red */
+li b {
+  background: #c10007;
+  color: white;
+}
+
+/* Medium priority is yellow */
+li span {
+  background: #ffdf20;
+}
+
+li small {
+  background: #1447e6;
+  color: white;
+}
+
+/* On tablets and laptops, the number box and buttons sit in one row */
+@media (min-width: 601px) {
+  .number-row {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}

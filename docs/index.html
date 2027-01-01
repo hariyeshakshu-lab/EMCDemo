@@ -1,213 +1,108 @@
-<!DOCTYPE html>
-<html>
+<!doctype html>
+<html lang="en">
 
-
-<!-- ========================================
-     PAGE SETTINGS
-     ======================================== -->
-
-
-<!--
-  Information for the browser. Visitors do not see this part
-
-  DOCTYPE       : says this is a modern HTML page
-  html          : holds the whole page
-  head          : holds the settings of the page
-  meta charset  : shows symbols such as ₹ and ★ correctly
-  meta viewport : makes the page fit the phone screen
-  title         : is the name on the browser tab
-  link          : connects the CSS file
--->
-
+<!-- Page settings and CSS files -->
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>LearnHub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Study Planner</title>
+  <link rel="stylesheet" href="output.css">
   <link rel="stylesheet" href="style.css">
 </head>
 
-
 <body>
 
-
-  <!-- ========================================
-       HEADER
-       ======================================== -->
-
-
-  <!--
-    The bar at the top of the page
-
-    header      : holds everything in the top bar
-    h1          : is the main heading, used here as the logo
-    input       : is the search box
-    placeholder : is the hint text inside the search box
-    nav         : groups the main menu links
-    a           : is a link
-    href="#"    : is an empty address, to be filled in later
-  -->
-
-  <header class="top-bar">
-    <h1>LearnHub</h1>
-
-    <input placeholder="Search courses">
-
-    <nav class="menu-links">
-      <a href="#">Home</a>
-      <a href="#">Courses</a>
-      <a href="#">Contact</a>
-    </nav>
-
-    <a href="#">Login</a>
+  <!-- Header with the app name -->
+  <header class="bg-blue-900 text-white px-4 py-6">
+    <div class="w-full max-w-[968px] mx-auto">
+      <h1 class="text-4xl font-bold m-0">My Study Planner</h1>
+      <p class="text-lg m-0">Add a task, tick it when it is done and track your progress.</p>
+    </div>
   </header>
 
+  <main class="w-full max-w-[1000px] mx-auto p-4 box-border">
 
-  <main>
+    <!-- Total, pending and completed counts -->
+    <section class="grid grid-cols-3 gap-4 text-center">
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="total-count">0</p>
+        <p class="text-sm m-0">Total</p>
+      </div>
 
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="pending-count">0</p>
+        <p class="text-sm m-0">Pending</p>
+      </div>
 
-    <!-- ========================================
-         BANNER
-         ======================================== -->
-
-
-    <!--
-      The first message visitors see
-
-      main    : holds the main content of the page
-      section : is one part of the page
-      h2      : is the heading of that part
-      p       : is a paragraph of text
-    -->
-
-    <section class="big-banner">
-      <h2>Learn new skills online</h2>
-      <p>Simple courses for beginners. Learn at your own pace, on your phone, tablet or laptop.</p>
-    </section>
-
-
-    <!-- ========================================
-         CATEGORIES
-         ======================================== -->
-
-
-    <!--
-      Quick links to each topic
-
-      section : keeps the heading and the links together
-      h2      : is the heading of this part
-      div     : groups the links, so CSS can put them in a row
-      a       : is one category link
-    -->
-
-    <section class="page-part">
-      <h2>Popular categories</h2>
-
-      <div class="category-list">
-        <a href="#">Frontend</a>
-        <a href="#">Backend</a>
-        <a href="#">Database</a>
-        <a href="#">Git</a>
+      <div class="count-box p-4 bg-blue-100 transition duration-300 hover:bg-green-100">
+        <p class="text-3xl font-bold m-0" id="completed-count">0</p>
+        <p class="text-sm m-0">Completed</p>
       </div>
     </section>
 
-
-    <!-- ========================================
-         COURSES
-         ======================================== -->
-
-
-    <!--
-      Six course cards. Every card is built in the same way
-
-      div course-list : groups all the cards, so CSS can put them in columns
-      div course-box  : is one course card
-      span discount   : is the discount label, used on the HTML course only
-      img             : is the course picture
-      src             : tells the browser where the picture is
-      alt             : describes the picture if it cannot be seen
-      h3              : is the course name
-      p               : is the rating or the price
-    -->
-
-    <section class="page-part">
-      <h2>Popular courses</h2>
-
-      <div class="course-list">
-
-        <div class="course-box">
-          <span class="discount">50% OFF</span>
-          <img src="images/html.jpg" alt="HTML course">
-          <h3>HTML</h3>
-          <p>Rating: 4.5 ★</p>
-          <p class="course-price">Price: ₹499 (was ₹998)</p>
-        </div>
-
-        <div class="course-box">
-          <img src="images/css.jpg" alt="CSS course">
-          <h3>CSS</h3>
-          <p>Rating: 4.6 ★</p>
-          <p class="course-price">Price: ₹599</p>
-        </div>
-
-        <div class="course-box">
-          <img src="images/javascript.jpg" alt="JavaScript course">
-          <h3>JavaScript</h3>
-          <p>Rating: 4.8 ★</p>
-          <p class="course-price">Price: ₹899</p>
-        </div>
-
-        <div class="course-box">
-          <img src="images/react.jpg" alt="React course">
-          <h3>React</h3>
-          <p>Rating: 4.7 ★</p>
-          <p class="course-price">Price: ₹999</p>
-        </div>
-
-        <div class="course-box">
-          <img src="images/python.jpg" alt="Python course">
-          <h3>Python</h3>
-          <p>Rating: 4.6 ★</p>
-          <p class="course-price">Price: ₹799</p>
-        </div>
-
-        <div class="course-box">
-          <img src="images/github.jpg" alt="GitHub course">
-          <h3>GitHub</h3>
-          <p>Rating: 4.4 ★</p>
-          <p class="course-price">Price: ₹399</p>
-        </div>
-
+    <!-- Progress bar and percentage -->
+    <section class="box mt-4">
+      <div class="flex justify-between items-center">
+        <h2 class="text-2xl font-bold m-0">Study progress</h2>
+        <span class="text-2xl font-bold" id="progress-text">0%</span>
       </div>
+      <!-- script.js fills this bar -->
+      <div id="progress-bar"></div>
     </section>
+
+    <!-- Form to add a task -->
+    <section class="box mt-4">
+      <h2 class="text-2xl font-bold m-0">Add a task</h2>
+
+      <label for="task-input">1. What do you need to do?</label>
+      <input id="task-input" placeholder="Read the class notes" maxlength="80">
+
+      <p class="question">2. Choose a priority</p>
+      <div class="flex flex-wrap gap-2">
+        <button id="high-button">High</button>
+        <button id="medium-button">Medium</button>
+        <button id="low-button">Low</button>
+      </div>
+
+      <button class="main-button mt-4" id="add-button">Add task</button>
+      <p class="message" id="add-message" role="status"></p>
+    </section>
+
+    <!-- Form to tick or delete a task by its number -->
+    <section class="box mt-4">
+      <h2 class="text-2xl font-bold m-0">Tick or delete a task</h2>
+
+      <label for="number-input">Type the task number from the list</label>
+      <div class="number-row">
+        <input id="number-input" placeholder="2" maxlength="3">
+        <button id="tick-button">Tick / untick</button>
+        <button id="delete-button">Delete</button>
+      </div>
+      <p class="message" id="change-message" role="status"></p>
+    </section>
+
+    <!-- Filter buttons and task list -->
+    <section class="box mt-4">
+      <div class="flex flex-wrap justify-between items-center gap-4">
+        <h2 class="text-2xl font-bold m-0">My tasks</h2>
+        <div class="flex flex-wrap gap-2">
+          <button id="all-button">All</button>
+          <button id="pending-button">Pending</button>
+          <button id="completed-button">Completed</button>
+        </div>
+      </div>
+
+      <!-- script.js adds the task rows here -->
+      <ul id="task-list"></ul>
+      <p class="text-sm m-0" id="list-note"></p>
+    </section>
+
+    <p class="text-sm text-center">The list resets when you reload the page.</p>
 
   </main>
 
-
-  <!-- ========================================
-       FOOTER
-       ======================================== -->
-
-
-  <!--
-    The end of the page
-
-    footer : holds the last part of the page
-    div    : groups the links, so CSS can put them in a row
-    a      : is a useful link
-    p      : is the copyright line
-  -->
-
-  <footer class="bottom-bar">
-    <div class="bottom-links">
-      <a href="#">About us</a>
-      <a href="#">Contact</a>
-      <a href="#">Help</a>
-      <a href="#">Privacy policy</a>
-    </div>
-
-    <p>Copyright 2026 LearnHub</p>
-  </footer>
-
+  <!-- JavaScript file, loaded last so the page is ready first -->
+  <script src="script.js"></script>
 
 </body>
 </html>
